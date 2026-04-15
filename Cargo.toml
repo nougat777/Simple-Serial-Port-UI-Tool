@@ -1,0 +1,10 @@
+[package]
+name = "egui-serial-tool"
+version = "0.1.0-alpha"
+edition = "2024"
+
+[dependencies]
+eframe = "0.32.3"
+os_info = "3.12.0"
+serialport = "4.9.0"
+anyhow = "1.0"
